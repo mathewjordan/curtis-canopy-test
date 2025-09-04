@@ -1,5 +1,5 @@
 collection:
-  uri: https://api.dc.library.northwestern.edu/api/v2/search?query=%28%22nez+perce%22%29&size=40&as=iiif
+  uri: https://api.dc.library.northwestern.edu/api/v2/collections/55ff2504-dd53-4943-b2cb-aeea46e77bc3?as=iiif
 iiif:
   thumbnails:
     # Enable to create thumbnails for Manifests missing `thumbnail` property
